@@ -1,0 +1,11 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - echo "Deploying static HTML website"
+  artifacts:
+    baseDirectory: .
+    files:
+      - '**/*'
+      
